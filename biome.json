@@ -33,5 +33,14 @@
         "organizeImports": "on"
       }
     }
-  }
+  },
+  "javascript": {
+		"formatter": {
+			"quoteStyle": "single",
+			"semicolons": "asNeeded",
+			"arrowParentheses":"asNeeded",
+			"jsxQuoteStyle":"double",
+			"trailingCommas":"es5"
+		}
+	}
 }
