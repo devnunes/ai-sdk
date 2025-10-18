@@ -1,11 +1,11 @@
 'use client'
 
-import { Bot, User2 } from 'lucide-react'
-import { ChatScrollToBottomButton } from './chat-scroll-to-bottom-button'
-import { useEffect, useRef, useState } from 'react'
-import { MessageInput } from './message-input'
-import { Markdown } from './markdown'
 import { useChat } from '@ai-sdk/react'
+import { Bot, User2 } from 'lucide-react'
+import { useEffect, useRef, useState } from 'react'
+import { ChatScrollToBottomButton } from './chat-scroll-to-bottom-button'
+import { Markdown } from './markdown'
+import { MessageInput } from './message-input'
 
 export function Chat() {
   const [input, setInput] = useState('')

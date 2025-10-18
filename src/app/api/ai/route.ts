@@ -7,7 +7,7 @@ export async function GET(_request: NextRequest) {
     model: openai('gpt-4o'),
     prompt: 'Traduza "Hello world para português!"',
     system:
-      'Você é uma AI especilizada em tradução, sempre retorne da maneira mais sucinta possível!',
+      'Você é uma AI especializada em tradução, sempre retorne da maneira mais sucinta possível!',
   })
 
   return NextResponse.json({ message: result.text })

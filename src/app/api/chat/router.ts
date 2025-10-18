@@ -1,5 +1,5 @@
 import { streamText, tool } from 'ai'
-import { type NextRequest } from 'next/server'
+import type { NextRequest } from 'next/server'
 import z from 'zod'
 import { openrouter } from '@/ai/open-router'
 

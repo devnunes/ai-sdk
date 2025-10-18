@@ -1,11 +1,7 @@
-function ChatHistoryItem({
-  isActive = false,
-}: {
-  isActive?: boolean
-}) {
+function ChatHistoryItem({ isActive = false }: { isActive?: boolean }) {
   return (
-    <button 
-      data-active={isActive} 
+    <button
+      data-active={isActive}
       className="truncate w-full text-left text-sm px-2.5 py-2 rounded-md cursor-pointer text-zinc-100 data-active:bg-zinc-900 hover:bg-zinc-900"
     >
       How to create Next.js applications...
