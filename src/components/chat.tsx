@@ -28,17 +28,14 @@ export function Chat() {
     }
   }, [])
 
-  // useEffect(() => {
-  //   if (messages.length > 0 && status === 'streaming' && containerRef.current) {
-  //     containerRef.current.scrollTo({
-  //       top: containerRef.current.scrollHeight,
-  //       behavior: "smooth",
-  //     })
-  //   }
-  // }, [
-  //   messages,
-  //   status,
-  // ])
+  useEffect(() => {
+    if (messages.length > 0 && status === 'streaming' && containerRef.current) {
+      containerRef.current.scrollTo({
+        top: containerRef.current.scrollHeight,
+        behavior: 'smooth',
+      })
+    }
+  }, [messages, status])
 
   return (
     <>
